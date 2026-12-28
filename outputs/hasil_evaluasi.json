@@ -1,0 +1,49 @@
+{
+  "data_cleaning": {
+    "rows_before": 1338,
+    "duplicate_rows_removed": 1,
+    "rows_after": 1337,
+    "missing_values_raw": 0
+  },
+  "split": {
+    "train_rows": 1069,
+    "test_rows": 268,
+    "seed": 42
+  },
+  "primary_metric": "MAE",
+  "best_model": "Random Forest",
+  "model_results": [
+    {
+      "model": "Random Forest",
+      "cv_train_MAE": 2564.85,
+      "MAE": 2430.31,
+      "RMSE": 4253.44,
+      "R2": 0.9015,
+      "best_params": {
+        "model__max_depth": 5,
+        "model__min_samples_split": 2,
+        "model__n_estimators": 200
+      }
+    },
+    {
+      "model": "Linear Regression",
+      "cv_train_MAE": null,
+      "MAE": 4177.05,
+      "RMSE": 5956.34,
+      "R2": 0.8069,
+      "best_params": {
+        "fit_intercept": true
+      }
+    },
+    {
+      "model": "Ridge Regression",
+      "cv_train_MAE": 4207.71,
+      "MAE": 4178.74,
+      "RMSE": 5957.88,
+      "R2": 0.8068,
+      "best_params": {
+        "model__alpha": 0.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+kategori_contoh,age,bmi,children,sex,smoker,region,aktual_usd,prediksi_usd,error_usd,abs_error_usd,error_pct
+Akurasi Terbaik,33,36.29,3,female,no,northeast,6551.75,6553.69,-1.94,1.94,0.0
+Error Median,18,39.16,0,female,no,southeast,1633.04,3062.23,-1429.19,1429.19,87.5
+Error Terbesar,45,27.645,1,female,no,northwest,28340.19,8955.29,19384.9,19384.9,68.4

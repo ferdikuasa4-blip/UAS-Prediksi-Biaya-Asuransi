@@ -1,0 +1,21 @@
+{
+  "project_name": "Prediksi Biaya Asuransi Kesehatan (Regresi)",
+  "random_seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "data_path": "data/insurance.csv",
+  "data_url_github": "https://raw.githubusercontent.com/stedy/Machine-Learning-with-R-datasets/master/insurance.csv",
+  "data_url_kaggle": "https://www.kaggle.com/datasets/mirichoi0218/insurance",
+  "target_column": "charges",
+  "numeric_features": ["age", "bmi", "children"],
+  "categorical_features": ["sex", "smoker", "region"],
+  "primary_metric": "MAE",
+  "model_output_path": "models/model_asuransi.joblib",
+  "output_dir": "outputs",
+  "ridge_alpha_grid": [0.1, 1.0, 10.0, 50.0, 100.0],
+  "rf_param_grid": {
+    "model__n_estimators": [100, 200],
+    "model__max_depth": [5, 10, null],
+    "model__min_samples_split": [2, 5]
+  }
+}
